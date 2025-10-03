@@ -22,17 +22,17 @@ export default function Home() {
 
   const founder: Person = {
     id: 0,
-    name: "Jan Alam",
+    name: "Sher Alam",
     role: "CEO",
-    img: "/images/ceo-6.jpg",
-    whatsapp: "https://wa.me/923458877668",
-    facebook: "https://www.facebook.com/janalam20/",
+    img: "/images/ceo-5.jpg",
+    whatsapp: "https://wa.me/923158345140",
+    facebook: "https://www.facebook.com/sheralam.khan.77694",
     instagram: "https://instagram.com/",
-    tiktok: "https://tiktok.com/@janalam_zargar77",
+    tiktok: "https://tiktok.com/@sheralamsz2",
     address:
       "Shabnam Jewellers, Banaras Main Sarafa Bazar Near Malang Hotel, Karachi West",
     intro:
-      "Jan Alam is the visionary CEO of Shabnam Jewellers, with 20+ years of experience in gold jewellery.",
+      "Sher Alam is the visionary CEO of Shabnam Jewellers, with 25+ years of experience in gold jewellery.",
   };
 
   return (
